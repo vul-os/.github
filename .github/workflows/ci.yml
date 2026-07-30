@@ -1,0 +1,76 @@
+name: CI
+
+# NOTE: workflows are NOT inherited by member repositories. This one gates THIS
+# repository only — see README.md, "What GitHub does and does not inherit".
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gates:
+    name: org-defaults gates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+
+      - name: Show what is being gated
+        run: |
+          echo "tracked files:    $(git ls-files | wc -l)"
+          echo "issue templates:  $(git ls-files '.github/ISSUE_TEMPLATE/*' | wc -l)"
+          echo "origin:           $(git remote get-url origin)"
+
+      # test_the_remote_is_actually_the_dot_github_repository reads `origin`.
+      # actions/checkout sets it to the HTTPS form of this repo, which still ends
+      # in `/.github`, so the gate is meaningful in CI as well as locally.
+      - name: Run the gates
+        run: python -m pytest -v
+
+      # Every issue form and the chooser config must be valid YAML, or GitHub
+      # silently drops the template and the chooser falls back to blank issues.
+      # A malformed form is invisible until someone tries to open an issue.
+      - name: Issue templates are parseable YAML
+        run: |
+          python - <<'PY'
+          import pathlib, sys, yaml
+          files = sorted(pathlib.Path(".github/ISSUE_TEMPLATE").glob("*.y*ml"))
+          if not files:
+              sys.exit("no issue templates found — expected at least the chooser config")
+          bad = []
+          for f in files:
+              try:
+                  yaml.safe_load(f.read_text())
+              except yaml.YAMLError as exc:
+                  bad.append(f"{f}: {exc}")
+          print(f"parsed {len(files)} template(s): {[f.name for f in files]}")
+          if bad:
+              sys.exit("invalid YAML:\n  " + "\n  ".join(bad))
+          PY
+
+      - name: The gates did not modify the working tree
+        run: |
+          changed=$(git status --porcelain)
+          if [ -n "$changed" ]; then
+            echo "::error::running CI modified the repository:" >&2
+            printf '%s\n' "$changed" >&2
+            exit 1
+          fi
+          echo "working tree clean"

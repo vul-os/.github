@@ -1,0 +1,9 @@
+# The gates in tests/ are the only Python here.
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

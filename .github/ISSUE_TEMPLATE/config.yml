@@ -1,0 +1,24 @@
+# Controls the chooser shown when someone clicks "New issue" in any public
+# vul-os repo that does not define its own ISSUE_TEMPLATE/.
+#
+# blank_issues_enabled: true on purpose. A template that does not fit is a
+# reason people give up rather than a reason they fill it in properly, and a
+# short honest freeform report beats a coerced one.
+blank_issues_enabled: true
+
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/vul-os/.github/blob/main/SECURITY.md
+    about: >-
+      Do NOT open a public issue. Use the repository's Security tab
+      ("Report a vulnerability") or email security@vulos.org.
+
+  - name: Question about using or deploying something
+    url: https://github.com/vul-os/.github/blob/main/SUPPORT.md
+    about: >-
+      Read the repo's README and docs/ first. If the docs are wrong or missing,
+      that IS a bug worth reporting — use the documentation template.
+
+  - name: How to contribute
+    url: https://github.com/vul-os/.github/blob/main/CONTRIBUTING.md
+    about: Ground rules, PR conventions, and what to open an issue for first.

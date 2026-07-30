@@ -1,0 +1,6 @@
+# Everything the gates in tests/ need.
+#
+# This repository holds no code — it is the org-level `.github` repo: the profile
+# page plus community-health defaults. The gates check that those files are where
+# GitHub actually reads them from, which needs nothing but pytest.
+pytest>=7.4

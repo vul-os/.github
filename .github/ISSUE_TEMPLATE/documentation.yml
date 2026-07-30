@@ -1,0 +1,43 @@
+name: Documentation problem
+description: The docs are wrong, missing, out of date, or contradict the code.
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Documentation defects are tracked like any other defect here. A README
+        that claims something the code does not do is a bug, and so is a step you
+        could not follow.
+
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: File and, if you can, the line or heading.
+      placeholder: "README.md — 'Quick start', or docs/MANUFACTURING.md line 17"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem
+      options:
+        - "Says something that is not true of the code"
+        - "Missing — I could not find how to do this at all"
+        - "Out of date — describes an older version"
+        - "Instructions do not work when followed"
+        - "Broken link, or points at a file that does not exist"
+        - "Unclear or ambiguous"
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: What it says, and what is actually the case
+      description: >-
+        Quote the passage, then say what you observed instead. If a command in the
+        docs failed, paste the command and the error.
+    validations:
+      required: true

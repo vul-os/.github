@@ -32,10 +32,6 @@ There is no central Vulos service to depend on and nothing to unsubscribe from.
 <td width="56"><img src="https://vulos.org/product-logos/os.png" width="40" alt=""></td>
 <td><b><a href="https://github.com/vul-os/vulos">vulos</a></b><br>The web-native personal OS — desktop, windows, files, terminal, app store, and your private AI. Self-hostable, runs in any browser and on bare metal.</td>
 </tr>
-<tr>
-<td><img src="https://vulos.org/product-logos/kotva.svg" width="40" alt=""></td>
-<td><b><a href="https://github.com/vul-os/kotva">kotva</a></b><br>The sovereign substrate — a narrow-waist protocol family for identity, signed objects, transport, and delivery that the suite is built on.</td>
-</tr>
 </table>
 
 ## ▸ Productivity
@@ -91,15 +87,28 @@ There is no central Vulos service to depend on and nothing to unsubscribe from.
 
 ## ▸ Engines, substrates &amp; rails
 
-<sub>The headless layer — gateways, engines, substrates and reference nodes you run as a service and point your own apps at.</sub>
+<sub>Headless services you run and point your own apps at — not desktop apps.</sub>
 
 <table>
 <tr><td width="56"><img src="https://vulos.org/product-logos/llmux.svg" width="38"></td><td><b><a href="https://github.com/vul-os/llmux">llmux</a></b> — The sovereign OpenAI-compatible AI gateway — routing, fallbacks, budgets, inference on your box.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/openrate.svg" width="38"></td><td><b><a href="https://github.com/vul-os/openrate">openrate</a></b> — Open, ZAR-anchored exchange-rate engine — an auditable currency graph.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/patala.svg" width="38"></td><td><b><a href="https://github.com/vul-os/patala">patala</a></b> — Sovereign, centerless payment-rail substrate — one honest interface over fiat &amp; crypto rails.</td></tr>
+</table>
+
+## ▸ Databases
+
+<table>
+<tr><td width="56"><img src="https://vulos.org/product-logos/basin.svg" width="38"></td><td><b><a href="https://github.com/vul-os/basin">basin</a></b> — Multi-tenant, Postgres-compatible database on object storage — cheaper disk, native branching.</td></tr>
+</table>
+
+## ▸ Protocol &amp; substrate
+
+<sub>KOTVA — the narrow-waist protocol family the whole suite rides on — with its reference broker and mail node.</sub>
+
+<table>
+<tr><td width="56"><img src="https://vulos.org/product-logos/kotva.svg" width="38"></td><td><b><a href="https://github.com/vul-os/kotva">kotva</a></b> — The sovereign substrate — identity, signed objects, transport &amp; delivery. The whole suite is built on it.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/ephor.svg" width="38"></td><td><b><a href="https://github.com/vul-os/ephor">ephor</a></b> — The KOTVA broker reference implementation — swappable, self-hostable, content-blind relays.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/envoir.svg" width="38"></td><td><b><a href="https://github.com/vul-os/envoir">envoir</a></b> — The sovereign node reference implementation of KOTVA-Mail — mail from the keypair up.</td></tr>
-<tr><td><img src="https://vulos.org/product-logos/basin.svg" width="38"></td><td><b><a href="https://github.com/vul-os/basin">basin</a></b> — Multi-tenant, Postgres-compatible database on object storage — cheaper disk, native branching.</td></tr>
 </table>
 
 ---

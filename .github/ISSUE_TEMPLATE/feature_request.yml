@@ -1,0 +1,68 @@
+name: Feature request
+description: Propose a capability that does not exist yet.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open this **before** writing the code. It is much cheaper to find out
+        that something is already planned — or deliberately not wanted — than to
+        find out in review.
+
+        Two constraints apply to every Vulos product and are not negotiable, so
+        it is worth checking your idea against them first:
+
+        - **Nothing may require a hosted third-party service**, and nothing may
+          make a network call on a default path. It has to work offline, on a box
+          the user owns, with no accounts.
+        - **Products never import each other.** If a feature needs two products
+          to know about one another, it belongs in the shared substrate
+          ([kotva](https://github.com/vul-os/kotva)) or not at all.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: >-
+        What are you unable to do today? Describe the situation, not the solution
+        — the best fix is often not the one the reporter had in mind.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+      description: How you think it should work, from a user's point of view.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you tried or considered instead
+      description: >-
+        Existing features, workarounds, or other designs — and why they are not
+        enough. "Nothing" is a valid answer.
+
+  - type: dropdown
+    id: offer
+    attributes:
+      label: Would you be willing to implement it?
+      description: Not a commitment, and not required. It just helps with sequencing.
+      options:
+        - "Yes, with guidance on the approach"
+        - "Yes, I have a working patch already"
+        - "No, proposing only"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues, including closed ones.
+          required: true
+        - label: This does not require a hosted service or a default network call.
+          required: true
