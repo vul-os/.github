@@ -12,9 +12,7 @@ hardware **you** own. Open source, self-hostable, and yours to walk away with.
 
 [**vulos.org**](https://vulos.org) &nbsp;·&nbsp; [Projects](https://vulos.org/projects) &nbsp;·&nbsp; [Docs](https://vulos.org/docs) &nbsp;·&nbsp; [Downloads](https://vulos.org/downloads)
 
-![License](https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-6E56CF)
-![Self-hosted](https://img.shields.io/badge/hosting-your%20own%20box-16D97F)
-![No lock-in](https://img.shields.io/badge/lock--in-none-0AA)
+**MIT / Apache-2.0 · self-hosted, your own box · no lock-in**
 
 </div>
 
