@@ -56,7 +56,7 @@ There is no central Vulos service to depend on and nothing to unsubscribe from.
 <tr><td><img src="https://vulos.org/product-logos/beepbite.svg" width="38"></td><td><b><a href="https://github.com/vul-os/beepbite">beepbite</a></b> — A self-hostable restaurant point-of-sale you own — till, kitchen display, floor plan, delivery.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/flowstock.svg" width="38"></td><td><b><a href="https://github.com/vul-os/flowstock">flowstock</a></b> — Offline-first, multi-branch inventory &amp; stock control you own.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/cackle.svg" width="38"></td><td><b><a href="https://github.com/vul-os/cackle">cackle</a></b> — Events &amp; ticketing in one Go binary — Ed25519-signed tickets verifiable offline.</td></tr>
-<tr><td><img src="https://vulos.org/product-logos/propfix.svg" width="38"></td><td><b><a href="https://github.com/vul-os/propfix">propfix</a></b> — Self-hostable building maintenance &amp; inspections — jobs costed per unit.</td></tr>
+<tr><td><img src="https://vulos.org/product-logos/pango.svg" width="38"></td><td><b><a href="https://github.com/vul-os/pango">pango</a></b> — Self-hostable building maintenance &amp; inspections — jobs costed per unit.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/kilio.svg" width="38"></td><td><b><a href="https://github.com/vul-os/kilio">kilio</a></b> — Sealed, anonymous-first intake for sensitive claims — the host can't read submissions.</td></tr>
 </table>
 
