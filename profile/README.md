@@ -57,7 +57,6 @@ There is no central Vulos service to depend on and nothing to unsubscribe from.
 <tr><td><img src="https://vulos.org/product-logos/flowstock.svg" width="38"></td><td><b><a href="https://github.com/vul-os/flowstock">flowstock</a></b> — Offline-first, multi-branch inventory &amp; stock control you own.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/cackle.svg" width="38"></td><td><b><a href="https://github.com/vul-os/cackle">cackle</a></b> — Events &amp; ticketing in one Go binary — Ed25519-signed tickets verifiable offline.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/propfix.svg" width="38"></td><td><b><a href="https://github.com/vul-os/propfix">propfix</a></b> — Self-hostable building maintenance &amp; inspections — jobs costed per unit.</td></tr>
-<tr><td><img src="https://vulos.org/product-logos/athar.svg" width="38"></td><td><b><a href="https://github.com/vul-os/athar">athar</a></b> — Self-hosted web analytics with heatmaps — cookieless, no PII, data never leaves your server.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/kilio.svg" width="38"></td><td><b><a href="https://github.com/vul-os/kilio">kilio</a></b> — Sealed, anonymous-first intake for sensitive claims — the host can't read submissions.</td></tr>
 </table>
 
@@ -85,14 +84,15 @@ There is no central Vulos service to depend on and nothing to unsubscribe from.
 <tr><td><img src="https://vulos.org/product-logos/evermesh.svg" width="38"></td><td><b><a href="https://github.com/vul-os/evermesh">evermesh</a></b> — Decentralized, self-owned media that outlives its platforms. <i>(Experimental)</i></td></tr>
 </table>
 
-## ▸ Engines, substrates &amp; rails
+## ▸ Services &amp; engines
 
-<sub>Headless services you run and point your own apps at — not desktop apps.</sub>
+<sub>Headless services you self-host and point your own apps and sites at — not desktop apps.</sub>
 
 <table>
 <tr><td width="56"><img src="https://vulos.org/product-logos/llmux.svg" width="38"></td><td><b><a href="https://github.com/vul-os/llmux">llmux</a></b> — The sovereign OpenAI-compatible AI gateway — routing, fallbacks, budgets, inference on your box.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/openrate.svg" width="38"></td><td><b><a href="https://github.com/vul-os/openrate">openrate</a></b> — Open, ZAR-anchored exchange-rate engine — an auditable currency graph.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/patala.svg" width="38"></td><td><b><a href="https://github.com/vul-os/patala">patala</a></b> — Sovereign, centerless payment-rail substrate — one honest interface over fiat &amp; crypto rails.</td></tr>
+<tr><td><img src="https://vulos.org/product-logos/athar.svg" width="38"></td><td><b><a href="https://github.com/vul-os/athar">athar</a></b> — Self-hosted web analytics with heatmaps — cookieless, no PII, data never leaves your server.</td></tr>
 </table>
 
 ## ▸ Databases
