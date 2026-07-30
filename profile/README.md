@@ -1,3 +1,6 @@
+<!-- no-broker-dep:allow-file: org-profile table row catalogues ephor as one of the fleet's products,
+     with its own logo and one-line description -- a catalogue entry, not a dependency. -->
+
 <div align="center">
 
 <img src="https://vulos.org/product-logos/os.png" width="84" alt="Vulos" />
