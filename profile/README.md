@@ -1,4 +1,4 @@
-<!-- no-broker-dep:allow-file: org-profile table row catalogues ephor as one of the fleet's products,
+<!-- no-broker-dep:allow-file: org-profile table row catalogues pier as one of the fleet's products,
      with its own logo and one-line description -- a catalogue entry, not a dependency. -->
 
 <div align="center">
@@ -108,7 +108,7 @@ There is no central Vulos service to depend on and nothing to unsubscribe from.
 
 <table>
 <tr><td width="56"><img src="https://vulos.org/product-logos/kotva.svg?v=2" width="38"></td><td><b><a href="https://github.com/vul-os/kotva">kotva</a></b> — The sovereign substrate — identity, signed objects, transport &amp; delivery. The whole suite is built on it.</td></tr>
-<tr><td><img src="https://vulos.org/product-logos/ephor.svg?v=2" width="38"></td><td><b><a href="https://github.com/vul-os/ephor">ephor</a></b> — The KOTVA broker reference implementation — swappable, self-hostable, content-blind relays.</td></tr>
+<tr><td><img src="https://vulos.org/product-logos/pier.svg?v=2" width="38"></td><td><b><a href="https://github.com/vul-os/pier">pier</a></b> — The KOTVA broker reference implementation — swappable, self-hostable, content-blind relays.</td></tr>
 <tr><td><img src="https://vulos.org/product-logos/envoir.svg?v=2" width="38"></td><td><b><a href="https://github.com/vul-os/envoir">envoir</a></b> — The sovereign node reference implementation of KOTVA-Mail — mail from the keypair up.</td></tr>
 </table>
 
