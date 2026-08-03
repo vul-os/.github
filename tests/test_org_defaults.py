@@ -195,10 +195,14 @@ def test_the_profile_readme_uses_only_absolute_urls():
 
 
 def test_every_repo_the_profile_links_to_is_named_consistently():
-    """Catch typos in the 29 product links, which nothing else would notice."""
+    """Catch typos in the 28 product links, which nothing else would notice."""
+    # 29 -> 28 on 2026-08-03: flowstock was retired, its history folded into
+    # slipscan, and the vul-os/flowstock repo deleted. This floor exists to
+    # catch links silently vanishing, so it is lowered only alongside a repo
+    # that genuinely went away — never to make a red test green.
     text = (REPO / "profile" / "README.md").read_text(encoding="utf-8")
     slugs = re.findall(r"https://github\.com/vul-os/([A-Za-z0-9._-]+)", text)
-    assert len(slugs) >= 29, f"only {len(slugs)} vul-os repo links found in the profile"
+    assert len(slugs) >= 28, f"only {len(slugs)} vul-os repo links found in the profile"
 
     bad = [s for s in slugs if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", s)]
     assert not bad, (
