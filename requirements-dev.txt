@@ -2,5 +2,13 @@
 #
 # This repository holds no code — it is the org-level `.github` repo: the profile
 # page plus community-health defaults. The gates check that those files are where
-# GitHub actually reads them from, which needs nothing but pytest.
+# GitHub actually reads them from.
+#
+# PyYAML is here because ci.yml's "Issue templates are parseable YAML" step
+# imports it. That step was added after this file was written, and the line
+# above used to say the gates "need nothing but pytest" — so nothing ever
+# installed yaml and the step died on ModuleNotFoundError every run, without
+# ever parsing a template. A dependency a gate imports belongs in the file
+# that declares what the gates need.
 pytest==8.4.2
+PyYAML==6.0.3
